@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 10px;
+  height: 300px;
+  width: 400px;
+}
+.img {
+  height: 200px;
+  width: 350px;
+}
+.card-heading {
+  color: #ffffff;
+  margin-bottom: 0px;
+}
+.card-discription {
+  margin-top: 0px;
+  color: #f8fafc;
+}
+.btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}

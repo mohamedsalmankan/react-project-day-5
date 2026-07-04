@@ -1,0 +1,36 @@
+/* Write your CSS here */
+.register {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.register-img {
+  height: 50px;
+  width: 40px;
+}
+
+.yet-register-img {
+  height: 400px;
+  width: 400px;
+}
+.registrations-img {
+  height: 400px;
+  width: 400px;
+}
+.textCenter {
+  text-align: center;
+}
+.btnn {
+  background-color: #0967d2;
+  color: #ffffff;
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 0px solid;
+}
+.para {
+  text-align: center;
+  color: #64748b;
+  font-size: 22px;
+}
